@@ -1,5 +1,5 @@
 context:
-  version: "3.0.2"
+  version: "5.0.0"
 
 package:
   name: justext
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/j/justext/justext-${{ version }}.tar.gz
-    sha256: 13496a450c44c4cd5b5a75a5efcd9996066d2a189794ea99a49949685a0beb05
+    sha256: 7bbc275d60a9ba3bcd968fa33a312e50ebd0a556dd409cdde0f1dc5ee61a5acd
 
 build:
   number: 0
